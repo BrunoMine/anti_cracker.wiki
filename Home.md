@@ -1,1 +1,1 @@
-Esse projeto trabalha para manter a segurança dos servidores de minetest quanto a trapaças.
+Esse projeto trabalha para manter a segurança dos servidores de Minetest quanto a trapaças de qualquer espécie.
