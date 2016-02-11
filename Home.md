@@ -1,5 +1,6 @@
 Esse projeto trabalha para manter a segurança dos servidores de Minetest quanto a trapaças de qualquer espécie.
 
 Objetivos do projeto
-[]. Manter
-[]. Evoluir
+* [X] Impedir jogador de atravessar paredes de cavernas
+* [X] Impedir jogador de mover-se rápido para os lados
+* [ ] Impedir jogador de escavar itens muito rápido 
