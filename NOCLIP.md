@@ -1,0 +1,1 @@
+A ferramenta noclip
